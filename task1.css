@@ -1,0 +1,67 @@
+/* बेसिक सेटिंग */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 2000px; /* स्क्रोलिंग टेस्ट करण्यासाठी जादा उंची */
+}
+
+/* नेव्हिगेशन बार स्टाईल */
+nav {
+    position: fixed; /* मेनू एका जागी स्थिर राहण्यासाठी */
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    transition: 0.5s;
+    background: transparent;
+    z-index: 1000;
+}
+
+/* स्क्रोल केल्यावर येणारा बॅकग्राउंड रंग */
+nav.sticky {
+    background: #333;
+    padding: 15px 50px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: 0.3s; /* स्मूथ कलर चेंजसाठी */
+}
+
+/* Hover इफेक्ट */
+nav ul li a:hover {
+    color: #ff9800;
+}
+
+/* सेक्शन्सची स्टाईल */
+section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f4f4;
+    border-bottom: 1px solid #ddd;
+}
+
+#home { background: #2c3e50; color: white}; 
